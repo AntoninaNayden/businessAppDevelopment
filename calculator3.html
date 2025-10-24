@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Финансовый калькулятор (Шаг 1)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <h1>Финансовый калькулятор</h1>
+        
+        <div class="student-info">
+            <p><strong>ФИО:</strong> Найден Антонина Сергеевна</p>
+            <p><strong>Курс:</strong> 4</p>
+            <p><strong>Группа:</strong> 4</p>
+            <p><strong>Год:</strong> 2025</p>
+        </div>
+
+        <div class="form-group">
+            <label for="num1">Число 1:</label>
+            <input type="text" id="num1" class="number-input">
+        </div>
+
+        <div class="form-group">
+            <label for="num2">Число 2:</label>
+            <input type="text" id="num2" class="number-input">
+        </div>
+
+        <div class="operations">
+            <fieldset>
+                <legend>Выберите операцию:</legend>
+                <label>
+                    <input type="radio" name="operation" value="add" checked> Сложение (+)
+                </label>
+                <label>
+                    <input type="radio" name="operation" value="subtract"> Вычитание (-)
+                </label>
+            </fieldset>
+        </div>
+
+        <button id="calculate-btn">Вычислить</button>
+
+        <div class="result">
+            <h2>Результат:</h2>
+            <p id="result-output">---</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: #f0f2f5;
     display: flex;
     justify-content: center;
@@ -10,30 +10,30 @@ body {
 
 .calculator {
     background-color: #ffffff;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    padding: 24px;
-    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    padding: 30px;
+    width: 420px;
 }
 
 h1 {
     text-align: center;
-    color: #333;
+    color: #2c3e50;
     margin-top: 0;
+    font-size: 1.5rem;
 }
 
 .student-info {
-    font-size: 0.9em;
+    font-size: 0.85rem;
     color: #555;
-    background-color: #fafafa;
-    border: 1px solid #eee;
+    background-color: #f8f9fa;
+    border-left: 4px solid #007bff;
     padding: 10px;
-    border-radius: 4px;
     margin-bottom: 20px;
 }
 
 .student-info p {
-    margin: 4px 0;
+    margin: 2px 0;
 }
 
 .form-group {
@@ -42,63 +42,86 @@ h1 {
 
 .form-group label {
     display: block;
-    margin-bottom: 5px;
-    font-weight: bold;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #34495e;
 }
 
 .number-input {
     width: 100%;
-    padding: 8px;
-    box-sizing: border-box; /* Важно для padding */
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    font-size: 1.1em;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    transition: border-color 0.2s;
+}
+
+.number-input:focus {
+    border-color: #007bff;
+    outline: none;
 }
 
 .operations fieldset {
-    border: 1px solid #ccc;
-    border-radius: 4px;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
     padding: 10px;
 }
 
-.operations label {
-    display: block;
-    margin-bottom: 5px;
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.radio-group label {
     cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.radio-group input {
+    margin-right: 10px;
 }
 
 button {
     width: 100%;
     padding: 12px;
-    background-color: #007bff;
+    background-color: #28a745; /* Зеленый для действия */
     color: white;
     border: none;
-    border-radius: 4px;
+    border-radius: 5px;
     font-size: 1.1em;
     cursor: pointer;
-    margin-top: 10px;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: background-color 0.2s;
 }
 
 button:hover {
-    background-color: #0056b3;
+    background-color: #218838;
 }
 
 .result {
-    margin-top: 20px;
+    margin-top: 25px;
     text-align: center;
 }
 
 #result-output {
-    font-size: 1.4em;
+    font-size: 1.3em;
+    font-family: 'Courier New', Courier, monospace; /* Моноширинный для цифр */
     font-weight: bold;
     color: #333;
-    background-color: #f9f9f9;
-    padding: 10px;
-    border-radius: 4px;
-    border: 1px solid #eee;
-    word-wrap: break-word; /* Перенос длинных чисел */
+    background-color: #e9ecef;
+    padding: 15px;
+    border-radius: 5px;
+    word-break: break-all;
 }
 
 #result-output.error {
-    color: #d9534f;
+    color: #721c24;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    font-family: inherit; /* Обычный шрифт для ошибок */
+    font-size: 1em;
 }

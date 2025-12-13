@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Финансовый калькулятор (Шаг 1)</title>
+    <title>Финансовый калькулятор (Шаг 3)</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,40 +12,84 @@
         <h1>Финансовый калькулятор</h1>
         
         <div class="student-info">
-            <p><strong>ФИО:</strong> Найден Антонина Сергеевна</p>
-            <p><strong>Курс:</strong> 4</p>
-            <p><strong>Группа:</strong> 4</p>
+            <p><strong>ФИО:</strong> Иванов Иван Иванович</p>
+            <p><strong>Курс:</strong> 3</p>
+            <p><strong>Группа:</strong> ББИ-22-1</p>
             <p><strong>Год:</strong> 2025</p>
         </div>
 
+        <p class="formula">
+            Формула: **Число 1** [Op1] **(** **Число 2** [Op2] **Число 3** **)** [Op3] **Число 4**
+        </p>
+
         <div class="form-group">
             <label for="num1">Число 1:</label>
-            <input type="text" id="num1" class="number-input">
+            <input type="text" id="num1" class="number-input" value="0">
+        </div>
+        
+        <div class="form-group operation-select">
+            <label for="op1">Операция 1:</label>
+            <select id="op1">
+                <option value="add" selected>+</option>
+                <option value="subtract">-</option>
+                <option value="multiply">×</option>
+                <option value="divide">÷</option>
+            </select>
         </div>
 
         <div class="form-group">
             <label for="num2">Число 2:</label>
-            <input type="text" id="num2" class="number-input">
+            <input type="text" id="num2" class="number-input" value="0">
         </div>
 
-        <div class="operations">
-            <fieldset>
-                <legend>Выберите операцию:</legend>
-                <label>
-                    <input type="radio" name="operation" value="add" checked> Сложение (+)
-                </label>
-                <label>
-                    <input type="radio" name="operation" value="subtract"> Вычитание (-)
-                </label>
-            </fieldset>
+        <div class="form-group operation-select">
+            <label for="op2">Операция 2 (в скобках):</label>
+            <select id="op2">
+                <option value="add" selected>+</option>
+                <option value="subtract">-</option>
+                <option value="multiply">×</option>
+                <option value="divide">÷</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="num3">Число 3:</label>
+            <input type="text" id="num3" class="number-input" value="0">
+        </div>
+
+        <div class="form-group operation-select">
+            <label for="op3">Операция 3:</label>
+            <select id="op3">
+                <option value="add" selected>+</option>
+                <option value="subtract">-</option>
+                <option value="multiply">×</option>
+                <option value="divide">÷</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="num4">Число 4:</label>
+            <input type="text" id="num4" class="number-input" value="0">
         </div>
 
         <button id="calculate-btn">Вычислить</button>
 
         <div class="result">
-            <h2>Результат:</h2>
-            <p id="result-output">---</p>
+            <h2>Результат вычислений (10 знаков):</h2>
+            <p id="result-output-full">---</p>
         </div>
+        
+        <div class="rounding-options">
+            <h2>Округление итогового результата (до целых):</h2>
+            <fieldset>
+                <legend>Выберите метод округления:</legend>
+                <label><input type="radio" name="rounding" value="math" checked> Математическое (Half-up)</label>
+                <label><input type="radio" name="rounding" value="banking"> Бухгалтерское (Nearest Even)</label>
+                <label><input type="radio" name="rounding" value="truncate"> Усечение (Truncate)</label>
+            </fieldset>
+            <p id="result-output-rounded">---</p>
+        </div>
+
     </div>
 
     <script src="script.js"></script>
